@@ -1,0 +1,43 @@
+{
+  "name": "mcp-server-data-tools",
+  "version": "1.0.0",
+  "description": "MCP server with handy data transformation tools — JSON, CSV, Base64, hashing, UUIDs, timestamps, and more.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-server-data-tools": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/index.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "ai",
+    "data-tools",
+    "json",
+    "csv",
+    "base64",
+    "uuid",
+    "hash",
+    "developer-tools"
+  ],
+  "author": "mmm-magdy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmm-magdy/mcp-server-data-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mmm-magdy/mcp-server-data-tools/issues"
+  },
+  "homepage": "https://github.com/mmm-magdy/mcp-server-data-tools#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
