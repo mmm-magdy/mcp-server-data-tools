@@ -1,6 +1,6 @@
 {
   "name": "mcp-server-data-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server with handy data transformation tools — JSON, CSV, Base64, hashing, UUIDs, timestamps, and more.",
   "type": "module",
   "main": "src/index.js",
@@ -13,16 +13,21 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "claude",
-    "ai",
     "data-tools",
     "json",
     "csv",
     "base64",
     "uuid",
     "hash",
-    "developer-tools"
+    "developer-tools",
+    "data-transformation",
+    "url-encode",
+    "timestamp",
+    "regex",
+    "cli"
   ],
   "author": "mmm-magdy",
   "license": "MIT",

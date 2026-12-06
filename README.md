@@ -1,5 +1,9 @@
 # mcp-server-data-tools
 
+[![npm version](https://img.shields.io/npm/v/mcp-server-data-tools)](https://www.npmjs.com/package/mcp-server-data-tools)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js CI](https://github.com/mmm-magdy/mcp-server-data-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/mmm-magdy/mcp-server-data-tools/actions)
+
 A lightweight [MCP](https://modelcontextprotocol.io/) server packed with everyday data transformation tools.
 
 Converts formats, hashes strings, generates UUIDs, and handles the small jobs you do ten times a day.
